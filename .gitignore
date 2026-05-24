@@ -1,0 +1,9 @@
+*.extxyz
+*.tiff
+*.tif
+*.zip
+*.traj
+*.dcd
+*.log
+__pycache__/
+.DS_Store
